@@ -1,14 +1,14 @@
 {
-  "version": "2.1.0",
-  "versionCode": 84,
-  "releaseDate": "2026-11-27",
-  "title": "Sanal Bahçe v2.1.0 — Yeni 3B Çiftçi Mehmet, Gerçek Sulama & 60 FPS Optimizasyon!",
+  "version": "2.2.6",
+  "versionCode": 92,
+  "releaseDate": "2026-12-25",
+  "title": "Sanal Bahçe v2.2.6 — Yeni Mobil Balıkçılık, Ahır İçi, Heykelsi Vadi & Firebase Bulut Kayıt!",
   "notes": [
-    "Yeni 3B Karakter: Çiftçi Mehmet özgün 3B modeli ve el sallama animasyonlarıyla çiftliğe katıldı! Usta Hasan ve Çiftçi Elif portreleri düzeltildi.",
-    "Gerçek Sulama & Uzatılmış Büyüme: Ekinler artık sulandıkça büyür, taze su +%25 hız bonusu verir, yağmur tarlayı otomatik sular ve büyüme süreleri dengelendi.",
-    "Göz Yormayan Ceviz-Altın Arayüz: Büyütülmüş mobil butonlar, tam ekran Pazar / Dükkân / İnşa / Görev pencereleri ve akıcı kaydırma.",
-    "%100 Özgün Rahatlatıcı Stüdyo Sesleri: Yeni gündüz/gece müzikleri, kuş cıvıltıları, cırcır böcekleri ve yumuşak efektler.",
-    "Dev Performans Artışı: Poligon yükü %95 azaltılarak mobil cihazlarda sabit 60 FPS akıcılık sağlandı."
+    "Mobil Uyumlu Yeni Göl Balıkçılığı: Basılı tut-at mekaniği ve altın bölge bonusu, adil sar-bırak gerilim fiziği (kendi kendine kopma yok), kilitli göl kamerası ve 3B sıçrayan balıklar.",
+    "Yenilenen Ahır İçi: Kapıdan sırayla yürüyerek giriş-çıkış animasyonları, oyma ahşap 3B bölme tabelaları ve yuvarlak 3B kontrol düğmeleri.",
+    "Blender Heykelsi Arazi & 3B Tarla Düğmeleri: Yenilenen dağ silüeti, parlak bahar ışığı ve tarla üstünde doğrudan 3B hasat/sulama düğmeleri.",
+    "Akıllı İnşa & Yol Sistemi: Çapraz ve akıcı yol yerleştirme, üst üste koyma engeli (footprint çarpışma koruması) ve ağaç kaldırma desteği.",
+    "Firebase & Play Games Bulut Kayıt: Google Play Games bağlantısıyla Firestore otomatik bulut kayıt, bildirimler (FCM) ve Crashlytics kararlılık entegrasyonu."
   ],
   "updateUrl": "https://play.google.com/store/apps/details?id=com.batuhanklcky.sanalbahce",
   "downloadUrl": "https://play.google.com/store/apps/details?id=com.batuhanklcky.sanalbahce",

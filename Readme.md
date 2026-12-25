@@ -2,11 +2,11 @@
 
   <img src="img/app-icon.png" alt="Sanal Bahçe Logo" width="128" height="128" style="border-radius: 28px; box-shadow: 0 8px 24px rgba(0,0,0,0.35);" />
 
-  # 🌾 Sanal Bahçe (v2.1.0)
+  # 🌾 Sanal Bahçe (v2.2.6)
 
   ### %100 Özgün 3D Huzurlu Çiftlik, Zanaat & Köy Yaşamı Simülasyonu
 
-  [![Sürüm](https://img.shields.io/badge/S%C3%BCr%C3%BCm-v2.1.0%20(Build%2084)-34d399?style=for-the-badge&logo=android)](https://batuhanklcky.github.io/sanalbahce/anasayfa.html)
+  [![Sürüm](https://img.shields.io/badge/S%C3%BCr%C3%BCm-v2.2.6%20(Build%2092)-34d399?style=for-the-badge&logo=android)](https://batuhanklcky.github.io/sanalbahce/anasayfa.html)
   [![Oyun Motoru](https://img.shields.io/badge/Motor-Godot%20Engine%204.7.2-478cbf?style=for-the-badge&logo=godotengine&logoColor=white)](https://godotengine.org)
   [![3D Modelleme](https://img.shields.io/badge/3D-Blender%205.3%20PBR-f5792a?style=for-the-badge&logo=blender&logoColor=white)](https://www.blender.org)
   [![Performans](https://img.shields.io/badge/Performans-Sabit%2060%20FPS-22c55e?style=for-the-badge)](https://play.google.com/store/apps/details?id=com.batuhanklcky.sanalbahce)
@@ -14,7 +14,7 @@
   [![Lisans](https://img.shields.io/badge/Lisans-MIT-blue?style=for-the-badge)](LICENSE)
 
   <p align="center">
-    <b>Toprağın kokusunu hisset, tohum ek, can suyu ver, hayvanlarını besle, taş fırında köy ekmeği pişir ve tamamen sıfırdan modellenmiş otantik Anadolu köyünün huzurlu atmosferinde dinlen.</b>
+    <b>Toprağın kokusunu hisset, tohum ek, can suyu ver, hayvanlarını besle, taş fırında köy ekmeği pişir, doğu gölünde olta at ve tamamen sıfırdan modellenmiş otantik Anadolu köyünün huzurlu atmosferinde dinlen.</b>
   </p>
 
   <p align="center">
@@ -34,43 +34,43 @@
 ---
 
 <p align="center">
-  <img src="img/v210_feature_banner.jpg" alt="Sanal Bahçe v2.1.0 Kapak Görseli" width="100%" style="border-radius: 18px;" />
+  <img src="img/v226_feature_banner.jpg" alt="Sanal Bahçe v2.2.6 Kapak Görseli" width="100%" style="border-radius: 18px;" />
 </p>
 
 ---
 
-## 📸 Oyun İçi Görüntüler (v2.1.0)
+## 📸 Oyun İçi Görüntüler (v2.2.6)
 
 <div align="center">
   <table>
     <tr>
       <td width="50%">
-        <img src="img/v210_01_ciftlik.jpg" alt="Hayalindeki 3B Çiftliği Tasarla" style="border-radius: 12px;" />
-        <p align="center"><b>🏡 Panoramik 3B Çiftlik Üssü, Taş Yollar & Atölyeler</b></p>
+        <img src="img/v226_01_ciftlik.jpg" alt="Güneşli Çiftlik, 3B Hasat ve Sulama Düğmeleri" style="border-radius: 12px;" />
+        <p align="center"><b>🏡 Güneşli Çiftlik, 3B Hasat & Sulama Düğmeleri</b></p>
       </td>
       <td width="50%">
-        <img src="img/v210_02_ekinler.jpg" alt="Ek, Sula ve Bereketli Hasat Topla" style="border-radius: 12px;" />
-        <p align="center"><b>🌻 Gerçek Sulama Mekaniği, Rengârenk 3B Ekinler & Bahçeler</b></p>
+        <img src="img/v226_02_ahir.jpg" alt="Ahır İçi, Oyma Ahşap Tabelalar ve Animasyonlu Hayvanlar" style="border-radius: 12px;" />
+        <p align="center"><b>🐄 Ahır İçi, Oyma Ahşap Tabelalar & Animasyonlu Hayvanlar</b></p>
       </td>
     </tr>
     <tr>
       <td width="50%">
-        <img src="img/v210_03_hayvanlar.jpg" alt="Sevimli Hayvanlar ve Doğa Yaşamı" style="border-radius: 12px;" />
-        <p align="center"><b>🐄 Büyükbaş Ahırı, Tavuk Kümesi, Arı Kovanları & Yel Değirmeni</b></p>
+        <img src="img/v226_03_balikcilik.jpg" alt="Yeni Mobil Uyumlu Doğu Gölü Balıkçılığı" style="border-radius: 12px;" />
+        <p align="center"><b>🎣 Yeni Mobil Uyumlu Doğu Gölü Balıkçılığı</b></p>
       </td>
+      <td width="50%">
+        <img src="img/v226_04_vadi.jpg" alt="Blender Heykelsi Dağlar, Altın Saat ve Vadi" style="border-radius: 12px;" />
+        <p align="center"><b>🌄 Blender Heykelsi Dağlar, Altın Saat & Vadi</b></p>
+      </td>
+    </tr>
+    <tr>
       <td width="50%">
         <img src="img/v210_04_atolyeler.jpg" alt="Köy Atölyeleri ve Özgür İnşa" style="border-radius: 12px;" />
-        <p align="center"><b>🥖 Taş Fırın, Reçel Kazanı, Marangoz Kulübesi & Meyve Bahçesi</b></p>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%">
-        <img src="img/v210_05_dostlar.jpg" alt="Canlı 3B Köy Dostları ve Görevler" style="border-radius: 12px;" />
-        <p align="center"><b>👨‍🌾 Yeni 3B Çiftçi Mehmet, Çiftçi Elif & Köy Görevleri</b></p>
+        <p align="center"><b>🥖 Köy Atölyeleri, Taş Fırın & Özgür İnşa</b></p>
       </td>
       <td width="50%">
-        <img src="img/v210_06_evim.jpg" alt="Sıcak 3B Çiftlik Evi İçi" style="border-radius: 12px;" />
-        <p align="center"><b>🔥 Şömineli Sıcak 3B Çiftlik Evi İç Mekânı & Özelleştirme</b></p>
+        <img src="img/v210_06_evim.jpg" alt="Şömineli Sıcak Çiftlik Evi İç Mekânı" style="border-radius: 12px;" />
+        <p align="center"><b>🔥 Şömineli Sıcak Çiftlik Evi İç Mekânı</b></p>
       </td>
     </tr>
   </table>
@@ -86,30 +86,32 @@ Reklam baskısından ve yapay süre kısıtlamalarından uzak; tohumdan hasada, 
 
 ---
 
-## ✨ v2.1.0 (Build 84) Yenilikleri & Öne Çıkan Özellikler
+## ✨ v2.2.6 (Build 92) Yenilikleri & Öne Çıkan Özellikler
 
-### 👨‍🌾 1. Yeni 3B Karakter — Çiftçi Mehmet & Canlı Köy Sakinleri
-* **Blender 5.3 ile Sıfırdan Modellenmiş Çiftçi Mehmet (`CiftciMehmet.glb`):** Hasır şapkası, kırmızı fuları, kot tulumu ve yerleşik `Idle` / `Walk` / `Run` / `Wave` animasyonlarıyla artık ayrı bir 3B karakter olarak çiftlikte!
-* **Usta Hasan & Çiftçi Elif Düzeltmeleri:** Tüm köy karakterleri kendi 3B portreleri, doğru isimleri ve günlük görevleriyle kusursuz çalışır.
+### 🎣 1. Mobil Uyumlu Yeni Doğu Gölü Balıkçılığı
+* **Tek Parmakla Rahat Kontrol:** Eski küçük saat yönü makara yerine sağ altta büyük yuvarlak 3B düğme (`OLTA AT` → `BEKLE` → `ÇEK!` → `SAR!` / `BIRAK!`) ve tam ekran dokunma alanı.
+* **Altın Bölge Atışı & Adil Gerilim Fiziği:** Basılı tutup altın bölgede (`%72–%90`) bırakarak nadir balık şansını artırın; balık çırpınırken bırakıldığında misina güvenli biçimde soğur ve kendi kendine kopmaz.
+* **Kilitli Göl Kamerası & 3B Sıçrayan Balıklar:** Balık tutarken kamera sabitlenir, 3B olta göl yüzeyine hizalanır ve yakalanan türler özel 3B sıçrama animasyonu ile gerçek boyalı görsellerle sunulur.
 
-### 💧 2. Gerçek Sulama Mekaniği & Dengeli Büyüme Süreleri
-* **Can Suyu Olmadan Büyüme Durur:** Yeni ekilen tohumlar kuru toprakla ve `💧 Sula! (Durdu)` rozetiyle başlar; sulandığında toprak koyulaşır, ilk 25 saniyede **+%25 taze su hız bonusu** kazanır ve 90 saniye boyunca nemli kalır.
-* **Yağmur Etkileşimi & Yeni Büyüme Ritmi:** Yağmurlu havalarda tüm tarla otomatik sulanır. Ekin büyüme süreleri daha keyifli bir tarım temposu için uzatıldı (`Buğday 90 sn` – `İmparator Nilüferi 9 dk`).
+### 🐄 2. Yenilenen Ahır İçi & Sıralı Yürüyüş Animasyonları
+* **Canlı Giriş-Çıkış Akışı:** Ahır kapısı açılıp kapandığında hayvanlar anında ışınlanmaz; her biri sırasıyla kapıdan yürüyerek içeri girer veya meraya çıkar.
+* **Oyma Ahşap 3B Tabelalar & Yuvarlak Düğmeler:** Eski can barları ve düz metin etiketleri kaldırıldı; baş üstü asılı ahşap bölme tabelaları, kilitli kapı asma kilidi ve sadeleştirilmiş yuvarlak 3B kontrol düğmeleri eklendi.
 
-### 🪵 3. Göz Yormayan Ceviz-Altın Arayüz & Mobil Konfor
-* **Parlamasız Sıcak Palet:** Beyaz parlama yapmayan koyu ceviz (`#2A211B`) ve antik altın paneller, büyütülmüş dokunmatik butonlar.
-* **Tam Ekran Menüler:** Dükkân, İnşa, Pazar, Görevler ve Mutfak pencereleri tam ekran ferah ızgara düzenine geçirildi; dokunmatik kaydırma (`TouchScrollHelper`) Android için pürüzsüzleştirildi.
+### 🌄 3. Blender Heykelsi Arazi, Dağ Silüeti & 3B Tarla Düğmeleri
+* **Doğal Vadi Atmosferi:** Blender ile yeniden şekillendirilen arazi ve dağ silüeti, parlak bahar ışığı ve altın saat gökyüzüyle çok daha sıcak bir atmosfer sunar.
+* **Tarla Üstü 3B Aksiyonlar:** Sulama veya hasat hazır olduğunda ekinin üzerinde doğrudan 3B düğmeler belirir; tek dokunuşla sıraya alıp zahmetsizce toplayabilirsiniz.
 
-### 🎵 4. %100 Özgün Rahatlatıcı Stüdyo Ses Paketi
-* **35 Yeni 44.1 kHz Stereo OGG Ses:** Yumuşak gündüz & gece akustik müzikleri, kuş cıvıltıları, cırcır böcekleri, yağmur ambiyansı ve sıcak ahşap/kalimba/su efektleri. Master veriyolunda 8.8 kHz yumuşatıcı filtre ve limiter ile hiçbir ses kulak tırmalamaz.
+### 🛤️ 4. Akıllı İnşa, Çapraz Yol & Çarpışma Koruması
+* **Akıcı Yol Çizimi:** İnşa modunda evin önünden başlayıp çapraz ve kesintisiz yol yerleştirebilirsiniz; onay vermeden inşa tamamlanmaz.
+* **Üst Üste Koyma Engeli & Ağaç Kaldırma:** Tüm modeller kendi taban alanlarına (footprint) göre korunur, çakışma önlenir ve yerleştirilmiş ağaçlar istenildiğinde kaldırılabilir.
 
-### ⚡ 5. Dev Performans Optimizasyonu (-%94.9 Poligon · Sabit 60 FPS)
-* Sahne poligon yükü **4.3M → 218K** seviyesine düşürüldü; `MultiMeshInstance3D` arazi/ateş böceği toplulaştırması ve akıllı gölge optimizasyonuyla mobil cihazlarda sabit **60 FPS** akıcılık sağlandı.
+### ☁️ 5. Firebase + Google Play Games Otomatik Bulut Kayıt
+* **Çok Katmanlı Güvenli Kayıt:** Yerel diske ek olarak Google Play Games v2 üzerinden Firebase Auth ve Firestore `users/{uid}` altına otomatik bulut kaydı; internet olmadığında yerel yedek kesintisiz çalışır.
+* **FCM Bildirimleri & Crashlytics:** Android 13+ bildirim izni, `etkinlikler` konu aboneliği ve kararlılık takibiyle güvenli güncelleme altyapısı.
 
-### 🎨 6. %100 Özgün 3B Varlık Kütüphanesi & Köy Ekonomisi
-* **14 İskeletli & Animasyonlu Hayvan:** İnek, Alpaka, At, Geyik, Tilki, Tavuk, Civciv, Ördek, Sivas Kangalı, Corgi, Shiba, Van Kedisi, Tekir ve Scottish Fold.
-* **45+ Köy Binası & Atölye:** Çiftlik Evi (içi gezilebilir), Yel Değirmeni, Taş Fırın, Mandıra, Reçel Kazanı, Arı Kovanı, Tavuk Kümesi, Ahır, Marangoz Kulübesi, Pazar Tezgâhı ve Kemerli Kapı.
-* **3D Balıkçılık & Bulut Kayıt:** Parmak jestiyle olta atışı, dönen pirinç makara ve Google Play Games bulut kaydı.
+### ⚡ 6. Sabit 60 FPS Optimizasyon & %100 Özgün Varlıklar
+* **Optimize 3B Sahne:** `MultiMeshInstance3D` toplulaştırması, gölge optimizasyonu ve akıllı çizim mesafesiyle mobil cihazlarda sabit **60 FPS** akıcılık.
+* **Zengin Köy Ekonomisi:** 14 animasyonlu hayvan, 45+ köy binası ve atölye, 35 özgün 44.1 kHz stüdyo ses dosyası ve kesintisiz çevrimdışı oynanış.
 
 ---
 
@@ -118,11 +120,11 @@ Reklam baskısından ve yapay süre kısıtlamalarından uzak; tohumdan hasada, 
 | Katman | Teknoloji / Kütüphane | Açıklama |
 |---|---|---|
 | **Oyun Motoru** | Godot Engine 4.7.2 | GL Compatibility / Mobile uyumlu modern 3D mimari (60 FPS) |
-| **3D Modelleme & Rig** | Blender 5.3 + Cycles PBR | %100 özgün heykelsi modeller, tek draw-call karakter rigleri |
-| **Hedef Platform** | Android Native (AAB / APK) & Masaüstü | Android 8.0 – 15+ (API 26–36) tam uyumluluk · `v2.1.0` (`Build 84`) |
-| **Görsel & Render** | ACES Tone Mapping + MultiMesh + Özel Shaders | -%95 poligon yükü, yumuşak ışıklandırma, dinamik mevsim & hava |
+| **3D Modelleme & Rig** | Blender 5.3 + Cycles PBR | %100 özgün heykelsi arazi, dağlar ve karakter rigleri |
+| **Hedef Platform** | Android Native (AAB / APK) & Masaüstü | Android 8.0 – 15+ (API 26–36) tam uyumluluk · `v2.2.6` (`Build 92`) |
+| **Görsel & Render** | ACES Tone Mapping + MultiMesh + Özel Shaders | Yumuşak bahar & altın saat ışıklandırması, dinamik hava |
 | **Ses & Titreşim** | %100 Özgün 44.1 kHz OGG Vorbis + Master LPF | Rahatlatıcı müzikler, doğa ambiyansı ve dokunsal geri bildirim |
-| **Kayıt Sistemi** | Atomik Yerel Depolama & Bulut Aktarımı | Veri kaybını önleyen `save_game.json` + Google Play Games |
+| **Bulut & Analitik** | Firebase (Auth, Firestore, FCM, Crashlytics) + Play Games v2 | Otomatik bulut kayıt, bildirimler ve yerel yedekleme güvencesi |
 
 ---
 
