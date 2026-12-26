@@ -1,14 +1,14 @@
 {
-  "version": "2.2.6",
-  "versionCode": 92,
-  "releaseDate": "2026-12-25",
-  "title": "Sanal Bahçe v2.2.6 — Yeni Mobil Balıkçılık, Ahır İçi, Heykelsi Vadi & Firebase Bulut Kayıt!",
+  "version": "2.2.9",
+  "versionCode": 95,
+  "releaseDate": "2026-12-26",
+  "title": "Sanal Bahçe v2.2.9 — Arkadaş Bahçesi Ziyareti, Yeni 3B Arayüz, Organik Gübre & Bildirim Düzeltmesi!",
   "notes": [
-    "Mobil Uyumlu Yeni Göl Balıkçılığı: Basılı tut-at mekaniği ve altın bölge bonusu, adil sar-bırak gerilim fiziği (kendi kendine kopma yok), kilitli göl kamerası ve 3B sıçrayan balıklar.",
-    "Yenilenen Ahır İçi: Kapıdan sırayla yürüyerek giriş-çıkış animasyonları, oyma ahşap 3B bölme tabelaları ve yuvarlak 3B kontrol düğmeleri.",
-    "Blender Heykelsi Arazi & 3B Tarla Düğmeleri: Yenilenen dağ silüeti, parlak bahar ışığı ve tarla üstünde doğrudan 3B hasat/sulama düğmeleri.",
-    "Akıllı İnşa & Yol Sistemi: Çapraz ve akıcı yol yerleştirme, üst üste koyma engeli (footprint çarpışma koruması) ve ağaç kaldırma desteği.",
-    "Firebase & Play Games Bulut Kayıt: Google Play Games bağlantısıyla Firestore otomatik bulut kayıt, bildirimler (FCM) ve Crashlytics kararlılık entegrasyonu."
+    "Arkadaş Bahçesi Ziyareti Yenilendi: 4 haneli arkadaş kodu (SB-XXXX) ile gerçek bahçeleri ziyaret edin, beğenin ve günlük yardım bırakın (ayrı Supabase tablolarıyla güvenli altyapı).",
+    "Yeni 3B Arayüz & Köy Atölyeleri: Yenilenen giriş ekranı, modern 3B çerçeveler, parlak Üret / Sıra / Sat düğmeleri ve sığan üretim kuyruğu.",
+    "Organik Gübre & Hassas Tek Dokunuş: Altın gübre halkalarıyla x2 hasat; parsel kilidi ve tek dokunuş hassasiyetiyle yan parsel karışması giderildi.",
+    "Büyük FPS & Paket Optimizasyonu: Gölge, ışık ve ekran dışı animasyon elemesiyle daha akıcı mobil performans ve 57 MB daha hafif AAB paketi (161 MB).",
+    "Android Bildirim İzni & FCM Kanalı Düzeltmesi: Çiftliğe girişte pencere odağı beklenerek sorulan güvenilir Android 13+ bildirim izni ve 'Sanal Bahçe Etkinlikler' bildirim kanalı eklendi."
   ],
   "updateUrl": "https://play.google.com/store/apps/details?id=com.batuhanklcky.sanalbahce",
   "downloadUrl": "https://play.google.com/store/apps/details?id=com.batuhanklcky.sanalbahce",
